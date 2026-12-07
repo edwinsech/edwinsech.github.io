@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Anbba serverless architecture on Cloudflare: API, payments, signed webhooks, queue and AI generation">
+<title>Anbba serverless architecture on Cloudflare: API, payments, signed webhooks, queue and AI generation</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#3dd6b5"/></marker>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a30"/><stop offset="1" stop-color="#0d1424"/></linearGradient></defs>
+<rect width="1200" height="470" rx="20" fill="url(#g)"/>
+<path d="M220 95.0 H268" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M500 95.0 H578" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M800 95.0 H858" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M500 95.0 H540.0 V245.0 H578" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M385.0 130 V170.0 H385.0 V208" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M1005.0 130 V170.0 H1005.0 V208" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M860 245.0 H830.0 V395.0 H802" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M580 395.0 H540.0 V395.0 H502" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M270 395.0 H245.0 V395.0 H222" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<rect x="40" y="60" width="180" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="130.0" y="91.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">User</text>
+<text x="130.0" y="111.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">uploads photos</text>
+<rect x="270" y="60" width="230" height="70" rx="12" fill="#16203a" stroke="#3dd6b5" stroke-width="2"/>
+<text x="385.0" y="91.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Workers API</text>
+<text x="385.0" y="111.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">Hono · TypeScript</text>
+<rect x="580" y="60" width="220" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="690.0" y="91.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Payment</text>
+<text x="690.0" y="111.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">Wompi</text>
+<rect x="860" y="60" width="290" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="1005.0" y="91.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Webhook</text>
+<text x="1005.0" y="111.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">HMAC-signed</text>
+<rect x="580" y="210" width="220" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="690.0" y="241.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Free preview</text>
+<text x="690.0" y="261.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">image model</text>
+<rect x="270" y="210" width="230" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="385.0" y="241.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Database</text>
+<text x="385.0" y="261.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">D1</text>
+<rect x="860" y="210" width="290" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="1005.0" y="241.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Queue</text>
+<text x="1005.0" y="261.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">Cloudflare Queues</text>
+<rect x="580" y="360" width="220" height="70" rx="12" fill="#16203a" stroke="#3dd6b5" stroke-width="2"/>
+<text x="690.0" y="391.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Video generation</text>
+<text x="690.0" y="411.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">fal.ai models</text>
+<rect x="270" y="360" width="230" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="385.0" y="391.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Storage</text>
+<text x="385.0" y="411.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">R2</text>
+<rect x="40" y="360" width="180" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="130.0" y="400.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Video delivered</text>
+<text x="40" y="458" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5" font-style="italic">Bot protection with Turnstile and LLM-based content moderation run in the API before any generation.</text>
+</svg>

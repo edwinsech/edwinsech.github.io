@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-label="Omnichannel PQRS management: channels, Dynamics 365, automation and reporting (generic)">
+<title>Omnichannel PQRS management: channels, Dynamics 365, automation and reporting (generic)</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#3dd6b5"/></marker>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a30"/><stop offset="1" stop-color="#0d1424"/></linearGradient></defs>
+<rect width="1200" height="410" rx="20" fill="url(#g)"/>
+<path d="M260 95.0 H300.0 V205.0 H338" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M260 205.0 H338" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M260 315.0 H300.0 V205.0 H338" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M590 205.0 H630.0 V100.0 H668" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M900 100.0 H930.0 V90.0 H958" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M900 100.0 H930.0 V180.0 H958" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M590 205.0 H630.0 V335.0 H668" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M900 335.0 H958" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<rect x="40" y="60" width="220" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="150.0" y="91.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Power Pages portal</text>
+<text x="150.0" y="111.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">file · track requests</text>
+<rect x="40" y="170" width="220" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="150.0" y="201.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Anonymous form</text>
+<text x="150.0" y="221.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">Power Pages</text>
+<rect x="40" y="280" width="220" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="150.0" y="311.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Other channels</text>
+<text x="150.0" y="331.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">email · in person</text>
+<rect x="340" y="150" width="250" height="110" rx="12" fill="#16203a" stroke="#3dd6b5" stroke-width="2"/>
+<text x="465.0" y="201.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Dynamics 365</text>
+<text x="465.0" y="221.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">Customer Service</text>
+<text x="465.0" y="237.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">SLA · BPF · roles · areas</text>
+<rect x="670" y="60" width="230" height="80" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="785.0" y="96.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Power Automate</text>
+<text x="785.0" y="116.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">PDF · ES/EN notices</text>
+<text x="785.0" y="132.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">activity log</text>
+<rect x="960" y="60" width="200" height="60" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="1060.0" y="95.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Citizen email</text>
+<rect x="960" y="150" width="200" height="60" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="1060.0" y="185.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Customer Voice survey</text>
+<rect x="670" y="300" width="230" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="785.0" y="331.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Document management</text>
+<text x="785.0" y="351.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">Azure Blob Storage</text>
+<rect x="960" y="300" width="200" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="1060.0" y="331.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">KPI dashboard</text>
+<text x="1060.0" y="351.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">Power BI</text>
+</svg>

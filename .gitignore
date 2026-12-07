@@ -1,0 +1,16 @@
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Archivos locales y secretos
+.env
+.env.*
+*.log
+
+# Cloudflare / herramientas locales
+.wrangler/
+node_modules/

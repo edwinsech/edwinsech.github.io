@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="WhatsApp scheduling agent built with n8n: transcription, AI agent with memory and Google Calendar tools">
+<title>WhatsApp scheduling agent built with n8n: transcription, AI agent with memory and Google Calendar tools</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#3dd6b5"/></marker>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a30"/><stop offset="1" stop-color="#0d1424"/></linearGradient></defs>
+<rect width="1200" height="400" rx="20" fill="url(#g)"/>
+<path d="M220 175.0 H268" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M440 175.0 H488" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M640 175.0 H698" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<text x="670.0" y="167.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12">text</text>
+<path d="M565.0 210 V250.0 H565.0 V288" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<text x="573.0" y="244.0" text-anchor="start" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12">audio</text>
+<path d="M640 325.0 H670.0 V175.0 H698" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M805.0 210 V250.0 H805.0 V288" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M910 175.0 H935.0 V85.0 H958" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M910 175.0 H935.0 V200.0 H958" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M1060.0 130 V210.0 H1060.0 V288" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<rect x="40" y="140" width="180" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="130.0" y="171.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">WhatsApp</text>
+<text x="130.0" y="191.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">patient message</text>
+<rect x="270" y="140" width="170" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="355.0" y="180.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">n8n webhook</text>
+<rect x="490" y="140" width="150" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="565.0" y="180.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Voice note?</text>
+<rect x="490" y="290" width="150" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="565.0" y="321.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Transcription</text>
+<text x="565.0" y="341.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">OpenAI</text>
+<rect x="700" y="140" width="210" height="70" rx="12" fill="#16203a" stroke="#3dd6b5" stroke-width="2"/>
+<text x="805.0" y="171.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">AI agent</text>
+<text x="805.0" y="191.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">LLM · tools</text>
+<rect x="700" y="290" width="210" height="60" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="805.0" y="316.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Chat memory</text>
+<text x="805.0" y="336.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">PostgreSQL</text>
+<rect x="960" y="40" width="200" height="90" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="1060.0" y="81.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Google Calendar</text>
+<text x="1060.0" y="101.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">check · book</text>
+<text x="1060.0" y="117.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">reschedule · cancel</text>
+<rect x="960" y="170" width="200" height="60" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="1060.0" y="196.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Reply</text>
+<text x="1060.0" y="216.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">WhatsApp API</text>
+<rect x="960" y="290" width="200" height="60" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="1060.0" y="316.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Reminders</text>
+<text x="1060.0" y="336.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">scheduled</text>
+</svg>

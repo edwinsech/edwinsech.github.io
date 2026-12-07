@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="How Ganba works: on-device computer vision, rep counter and voice coach">
+<title>How Ganba works: on-device computer vision, rep counter and voice coach</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#3dd6b5"/></marker>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a30"/><stop offset="1" stop-color="#0d1424"/></linearGradient></defs>
+<rect width="1200" height="520" rx="20" fill="url(#g)"/>
+<rect x="20" y="360" width="1160" height="140" rx="14" fill="none" stroke="#2a3a62" stroke-dasharray="6 6"/>
+<text x="36" y="384" fill="#3dd6b5" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">DELIVERY</text>
+<path d="M230 130.0 H288" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M510 130.0 H568" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M790 130.0 H848" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<path d="M680.0 170 V210.0 H680.0 V248" fill="none" stroke="#3dd6b5" stroke-width="2" stroke-opacity=".75" marker-end="url(#a)"/>
+<rect x="40" y="90" width="190" height="80" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="135.0" y="126.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Phone camera</text>
+<text x="135.0" y="146.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">video stays on device</text>
+<rect x="290" y="90" width="220" height="80" rx="12" fill="#16203a" stroke="#3dd6b5" stroke-width="2"/>
+<text x="400.0" y="126.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">MediaPipe Pose</text>
+<text x="400.0" y="146.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">on-device estimation</text>
+<rect x="570" y="90" width="220" height="80" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="680.0" y="126.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Rep counter</text>
+<text x="680.0" y="146.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">state machine</text>
+<rect x="850" y="90" width="300" height="80" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="1000.0" y="126.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Voice coach</text>
+<text x="1000.0" y="146.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">6 characters · pre-generated audio</text>
+<rect x="570" y="250" width="220" height="70" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="680.0" y="290.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Routines &amp; history</text>
+<rect x="40" y="400" width="330" height="80" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="205.0" y="436.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Web app (PWA)</text>
+<text x="205.0" y="456.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">JavaScript · Service Worker</text>
+<rect x="430" y="400" width="330" height="80" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="595.0" y="436.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Android app (in progress)</text>
+<text x="595.0" y="456.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">Kotlin · Compose · CameraX</text>
+<rect x="820" y="400" width="330" height="80" rx="12" fill="#16203a" stroke="#2a3a62" stroke-width="1.5"/>
+<text x="985.0" y="436.0" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="15" font-weight="700">Cloudflare</text>
+<text x="985.0" y="456.0" text-anchor="middle" fill="#9fb0cf" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="12.5">hosting · Workers</text>
+</svg>
